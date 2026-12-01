@@ -34,7 +34,7 @@
     "@kyakujs/eslint-config": "workspace:*",
     "@kyakujs/tailwind-config": "workspace:*",
     "@kyakujs/tsconfig": "workspace:*",
-    "@types/react": "^19.3.2",
+    "@types/react": "^19.3.3",
     "eslint": "^10.16.0",
     "oxfmt": "^0.80.0",
     "react": "^19.3.1",
