@@ -1098,14 +1098,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eslint/config-array@npm:^0.23.6":
-  version: 0.23.6
-  resolution: "@eslint/config-array@npm:0.23.6"
+"@eslint/config-array@npm:^0.23.7":
+  version: 0.23.7
+  resolution: "@eslint/config-array@npm:0.23.7"
   dependencies:
     "@eslint/object-schema": "npm:^3.0.5"
     debug: "npm:^4.3.1"
     minimatch: "npm:^11.0.5"
-  checksum: 10c0/adf798a55b4f58e1db954347633ca2c07c51d413590f274f77d1d94d3413de3d321e3558e313f616a822cb76d90e9c378ec6dd2f49b3e51a2070e61f4405f2ae
+  checksum: 10c0/56e601428716fd32f74b5e32c41eaa5264cab013fadbf679bbae55b954bb1b58f7c2f0c552eeccfca4bcb4de6e458e65fa1325ef8c7e59f857b095893c56da80
   languageName: node
   linkType: hard
 
@@ -1516,7 +1516,7 @@ __metadata:
     "@kyakujs/eslint-config": "workspace:*"
     "@kyakujs/tsconfig": "workspace:*"
     better-auth: "npm:^1.6.30"
-    eslint: "npm:^10.15.0"
+    eslint: "npm:^10.16.0"
     oxfmt: "npm:^0.80.0"
     typescript: "npm:^6.0.3"
   languageName: unknown
@@ -1536,7 +1536,7 @@ __metadata:
     drizzle-kit: "npm:^0.31.11"
     drizzle-orm: "npm:^0.45.4"
     drizzle-seed: "npm:^0.3.1"
-    eslint: "npm:^10.15.0"
+    eslint: "npm:^10.16.0"
     oxfmt: "npm:^0.80.0"
     pg: "npm:^8.23.1"
     typescript: "npm:^6.0.3"
@@ -1552,7 +1552,7 @@ __metadata:
     "@tanstack/eslint-plugin-router": "npm:^1.162.0"
     "@types/eslint-plugin-jsx-a11y": "npm:^6.10.1"
     "@types/node": "npm:^26.6.10"
-    eslint: "npm:^10.15.0"
+    eslint: "npm:^10.16.0"
     eslint-plugin-import: "npm:^2.32.0"
     eslint-plugin-jsx-a11y: "npm:^6.10.2"
     eslint-plugin-react: "npm:^7.37.5"
@@ -1571,7 +1571,7 @@ __metadata:
     "@kyakujs/eslint-config": "workspace:*"
     "@kyakujs/tailwind-config": "workspace:*"
     "@kyakujs/tsconfig": "workspace:*"
-    eslint: "npm:^10.15.0"
+    eslint: "npm:^10.16.0"
     oxfmt: "npm:^0.80.0"
     typescript: "npm:^6.0.3"
   languageName: unknown
@@ -1602,7 +1602,7 @@ __metadata:
     "@kyakujs/tsconfig": "workspace:*"
     "@types/react": "npm:^19.3.2"
     class-variance-authority: "npm:^0.7.1"
-    eslint: "npm:^10.15.0"
+    eslint: "npm:^10.16.0"
     lucide-react: "npm:^1.79.0"
     oxfmt: "npm:^0.80.0"
     react: "npm:^19.3.1"
@@ -1640,7 +1640,7 @@ __metadata:
     "@vitejs/plugin-react": "npm:^6.3.0"
     better-auth: "npm:^1.6.30"
     dotenv-cli: "npm:^11.1.0"
-    eslint: "npm:^10.15.0"
+    eslint: "npm:^10.16.0"
     lucide-react: "npm:^1.79.0"
     oxc-transform-react: "npm:^0.158.0"
     oxfmt: "npm:^0.80.0"
@@ -1663,7 +1663,7 @@ __metadata:
     "@kyakujs/tsconfig": "workspace:*"
     "@rocicorp/zero": "npm:^1.12.0"
     dotenv-cli: "npm:^11.1.0"
-    eslint: "npm:^10.15.0"
+    eslint: "npm:^10.16.0"
     oxfmt: "npm:^0.80.0"
     typescript: "npm:^6.0.3"
     ulid: "npm:^3.0.2"
@@ -6548,13 +6548,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint@npm:^10.15.0":
-  version: 10.15.0
-  resolution: "eslint@npm:10.15.0"
+"eslint@npm:^10.16.0":
+  version: 10.16.0
+  resolution: "eslint@npm:10.16.0"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.8.0"
     "@eslint-community/regexpp": "npm:^4.12.2"
-    "@eslint/config-array": "npm:^0.23.6"
+    "@eslint/config-array": "npm:^0.23.7"
     "@eslint/config-helpers": "npm:^0.7.0"
     "@eslint/core": "npm:^1.2.1"
     "@eslint/plugin-kit": "npm:^0.7.3"
@@ -6589,7 +6589,7 @@ __metadata:
       optional: true
   bin:
     eslint: bin/eslint.js
-  checksum: 10c0/81775d3bc273007b3b6f08d114f57b0c83527e8ebbb89674726bbd29b66883a6fef016a0271e05014a067d1c1079514c5523df96b86740fdfe65ef56abacb030
+  checksum: 10c0/64e67dc2e943a596987f4f7ed721b0de5fdc3dcbfbeef64866c6415bf3d21d0a69a0b0d9e26b4092e295a5020f6f3ddd8e98d074e25e6528e53288e5dc48f771
   languageName: node
   linkType: hard
 
