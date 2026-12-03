@@ -28,7 +28,7 @@
     "@types/eslint-plugin-jsx-a11y": "^6.10.1",
     "@types/node": "^26.6.11",
     "eslint": "^10.16.0",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "typescript": "^6.0.3"
   }
 }
