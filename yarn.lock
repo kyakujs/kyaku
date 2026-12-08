@@ -1626,7 +1626,7 @@ __metadata:
     "@kyakujs/zero": "workspace:*"
     "@rocicorp/zero": "npm:^1.12.0"
     "@tailwindcss/vite": "npm:^4.3.5"
-    "@tanstack/react-hotkeys": "npm:^0.29.6"
+    "@tanstack/react-hotkeys": "npm:^0.30.1"
     "@tanstack/react-query": "npm:^5.108.4"
     "@tanstack/react-router": "npm:^1.170.46"
     "@tanstack/react-router-devtools": "npm:^1.167.4"
@@ -3858,10 +3858,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/hotkeys@npm:0.40.2":
-  version: 0.40.2
-  resolution: "@tanstack/hotkeys@npm:0.40.2"
-  checksum: 10c0/4eaf10d41612f5cfe76a77d5d547b0f46ea652ce970543617fc0e1b16cb9360bc6a8eb99f84def9cb0f7cece7a48922d3aee4ec82e71dfa623631ed0a03dd472
+"@tanstack/hotkeys@npm:0.42.1":
+  version: 0.42.1
+  resolution: "@tanstack/hotkeys@npm:0.42.1"
+  checksum: 10c0/ffbc9e96a15cda55eba3493f895070d275ed338bdeadd31643bd8f0a2d5d59342ae8cc074291279031c04bce5919502771f6343e82933b3153f82bf5a88a1f10
   languageName: node
   linkType: hard
 
@@ -3872,15 +3872,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/react-hotkeys@npm:^0.29.6":
-  version: 0.29.6
-  resolution: "@tanstack/react-hotkeys@npm:0.29.6"
+"@tanstack/react-hotkeys@npm:^0.30.1":
+  version: 0.30.1
+  resolution: "@tanstack/react-hotkeys@npm:0.30.1"
   dependencies:
-    "@tanstack/hotkeys": "npm:0.40.2"
+    "@tanstack/hotkeys": "npm:0.42.1"
   peerDependencies:
     react: ">=18.0.0"
     react-dom: ">=18.0.0"
-  checksum: 10c0/c8027c338dbd39643fc60e19badd01b876bce73e56c30dac14fc0c5c843732a861e0dae7dce943222f03830fea3d5803089a9502dec52dee73590a13530eee52
+  checksum: 10c0/f079158f83eb248cd67d1f171200d984a6ec90aa0e3a0ddf0f19f97c5fef895ac86ff2c74ce3fe41cdda1ec38e9e5f30eb7a743ea77b6880d5764f1db9f778d5
   languageName: node
   linkType: hard
 
