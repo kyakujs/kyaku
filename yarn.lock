@@ -1603,7 +1603,7 @@ __metadata:
     "@types/react": "npm:^19.3.3"
     class-variance-authority: "npm:^0.7.1"
     eslint: "npm:^10.16.0"
-    lucide-react: "npm:^1.88.0"
+    lucide-react: "npm:^1.89.0"
     oxfmt: "npm:^0.82.0"
     react: "npm:^19.3.1"
     tailwind-merge: "npm:^3.7.3"
@@ -1641,7 +1641,7 @@ __metadata:
     better-auth: "npm:^1.6.30"
     dotenv-cli: "npm:^11.1.0"
     eslint: "npm:^10.16.0"
-    lucide-react: "npm:^1.88.0"
+    lucide-react: "npm:^1.89.0"
     oxc-transform-react: "npm:^0.158.0"
     oxfmt: "npm:^0.82.0"
     react: "npm:^19.3.1"
@@ -8169,16 +8169,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.88.0":
-  version: 1.88.0
-  resolution: "lucide-react@npm:1.88.0"
+"lucide-react@npm:^1.89.0":
+  version: 1.89.0
+  resolution: "lucide-react@npm:1.89.0"
   peerDependencies:
     "@types/react": "*"
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/80ff519525b8cc9f10b6d9c6efb973bab317bb5a81f797de799fbee6c46bd6d8d0eab73bbb68d8b0568551b20560d2a566c0adcc100f8dffd389809222cc5493
+  checksum: 10c0/013940d343bb4a217c7cd8092d02c298ac1e303636822f729599b42eb36c552445281fc8592a3b71319bd385a3d2d0ff7ce7fa9a1a5bf9aa1c2e653c4ab26969
   languageName: node
   linkType: hard
 
