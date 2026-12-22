@@ -12,3 +12,12 @@ catalog:
   vite-plus: 1.10.0
 overrides:
   vite@*: "catalog:"
+permissions:
+  "@cloudflare/oxlint-config":
+    skills: true
+  "@tanstack/devtools-vite":
+    skills: true
+  "@tanstack/react-router":
+    skills: true
+  "@tanstack/react-start":
+    skills: true
