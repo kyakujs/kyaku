@@ -1,3 +1,9 @@
+# Project Overview
+
+Kyaku is a self-hostable support application for handling customer requests.
+
+- [GLOSSARY.md](GLOSSARY.md): the domain language. Names in code use its terms.
+
 <!--VITE PLUS START-->
 
 # Using Vite+, the Unified Toolchain for the Web
