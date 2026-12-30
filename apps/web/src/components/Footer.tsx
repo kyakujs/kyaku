@@ -1,4 +1,6 @@
-const year = new Date().getFullYear();
+import { DateTime } from "effect";
+
+const year = DateTime.getPartUtc(DateTime.nowUnsafe(), "year");
 
 export default function Footer() {
   return (
