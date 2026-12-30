@@ -6,7 +6,7 @@
   "scripts": {
     "ready": "effect-tsgo vp check && vp run -r test && vp run -r build",
     "dev": "vp run web#dev",
-    "prepare": "vp config && effect-tsgo patch --typescript --oxlint"
+    "prepare": "vp config && effect-tsgo patch --typescript --oxlint --tsrs"
   },
   "devDependencies": {
     "@cloudflare/oxlint-config": "^0.2.0",
