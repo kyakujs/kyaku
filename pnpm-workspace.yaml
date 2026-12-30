@@ -7,7 +7,9 @@ catalogMode: prefer
 
 catalog:
   "@effect/tsgo": ^0.80.0
+  "@effect/vitest": ^4.2.3
   "@types/node": ^26.6.5
+  effect: ^4.2.3
   typescript: ^7.0.2
   vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
   vite-plus: 1.12.0
@@ -22,3 +24,6 @@ permissions:
     skills: true
   "@tanstack/react-start":
     skills: true
+minimumReleaseAgeExclude:
+  - "@effect/vitest@4.2.3"
+  - effect@4.2.3
